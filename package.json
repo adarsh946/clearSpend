@@ -1,5 +1,5 @@
 {
-  "name": "my-turborepo",
+  "name": "flowbit_dashboard",
   "private": true,
   "scripts": {
     "build": "turbo run build",
